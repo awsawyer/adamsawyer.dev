@@ -1,0 +1,60 @@
+/* Site colors matched to the brand header, so the header sits on the page
+   with no visible edge. Light uses the Adamantine light shades; dark uses
+   the header's navy. */
+:root {
+    --theme: #f6f8fc;
+    --entry: #ffffff;
+    --primary: #0b1a33;
+    --secondary: #5a677e;
+    --tertiary: #c5d3ec;
+    --content: #1a2740;
+    --code-bg: #edf2fa;
+    --border: #dce3ef;
+}
+
+:root[data-theme="dark"] {
+    --theme: #1b2a3b;
+    --entry: #223347;
+    --primary: #f4ecdd;
+    --secondary: #a9b4c2;
+    --tertiary: #3a4d63;
+    --content: #d3d9e0;
+    --code-block-bg: #162231;
+    --code-bg: #2a3b50;
+    --border: #2e4157;
+}
+
+.list {
+    background: var(--theme);
+}
+
+/* Home page brand header: centered, see-through images. The light one shows
+   by default and the dark one in dark mode. */
+.home-info .entry-content img {
+    width: min(100%, 520px);
+    height: auto;
+    margin: var(--gap) auto;
+}
+
+.home-info .entry-content img[src$="#only-dark"] {
+    display: none;
+}
+
+:root[data-theme="dark"] .home-info .entry-content img[src$="#only-light"] {
+    display: none;
+}
+
+:root[data-theme="dark"] .home-info .entry-content img[src$="#only-dark"] {
+    display: block;
+}
+
+/* The header image carries the site name, so the greeting heading is hidden
+   from view and kept for screen readers. Delete this rule to show it again. */
+.home-info .entry-header {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
