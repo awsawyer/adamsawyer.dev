@@ -7,10 +7,16 @@ theme = 'PaperMod'
   mainSections = ['posts', 'guides']
   ShowRssButtonInSectionTermList = true
 
+  [params.label]
+    text = "Home"
+
   [params.homeInfoParams]
     Title = "Hi, I'm Adam. 👋"
     Content = """
-I live in South Carolina, I work with AI, and I build iOS apps on the side.
+![adamsawyer.dev](/images/header-light.png#only-light)
+![adamsawyer.dev](/images/header-dark.png#only-dark)
+
+I'm Adam. I live in Charleston, South Carolina, with my family. I work with AI for a living: these days I build agents and the code behind them at Norseman. Before that I was at Qlik, where I led teams involved in digital business transformation, using AI and agents. On the side I build iOS apps, and I recently started a small company, [Adamantine Software](https://adamantinesoftware.com).
 
 Take a look at [Posts](/posts/) for what I'm thinking about, [Guides](/guides/) for step-by-step help with AI and code, and [About](/about/) for the longer version.
 
